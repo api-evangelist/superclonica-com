@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SuperClonica text to speech is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://superclonica.com/
+SuperClonica provides a text‑to‑speech API offering affordable, high‑quality synthetic voices. Plans start at $5 per month for up to 216 hours of audio, with fast generation (first sound in 300 ms) and support for marketplace and custom voices. The service targets developers needing scalable speech synthesis for applications such as voice assistants, audiobooks, and accessibility tools.
+
+**Areas:** text-to-speech · speech API · custom AI voices · offline synthesis · voice catalog
+
+## SuperClonica text to speech on APIs.io
+
+Everything profiled for SuperClonica text to speech is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/superclonica-com/](https://apis.io/providers/superclonica-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [SuperClonica text to speech API](https://apis.io/apis/superclonica-com/superclonica-com-api/) — SuperClonica text to speech API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetApiV1UsageResponse](https://apis.io/schemas/superclonica-com/superclonica-com-get-api-v1-usage-response/)
+- [GetApiV1VoicesResponse](https://apis.io/schemas/superclonica-com/superclonica-com-get-api-v1-voices-response/)
+- [PostApiV1SpeechRequest](https://apis.io/schemas/superclonica-com/superclonica-com-post-api-v1-speech-request/)
+- [PostSynthesizeResponse](https://apis.io/schemas/superclonica-com/superclonica-com-post-synthesize-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Superclonica Com Context](https://apis.io/jsonld/superclonica-com/superclonica-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SuperClonica text to speech API Rules](https://apis.io/rules/superclonica-com/superclonica-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SuperClonica text to speech Authentication](https://apis.io/security/superclonica-com/superclonica-com-authentication/)
+- [SuperClonica text to speech Domain Security](https://apis.io/security/superclonica-com/superclonica-com-domain-security/)
+- [SuperClonica text to speech Vulnerability Disclosure](https://apis.io/security/superclonica-com/superclonica-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SuperClonica text to speech Plans Pricing](https://apis.io/plans/superclonica-com/superclonica-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://superclonica.com/)
+- [Documentation](https://superclonica.com/en/guides/cj-voice)
+- [API reference](https://superclonica.com/llms.txt)
+- [Terms of service](https://superclonica.com/en/terms)
+- [Privacy policy](https://superclonica.com/en/privacy)
+
+## API Evangelist rating
+
+**Kin Score 48.7** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 40.0 |
+
+**Agent readiness 39.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 32.0** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/superclonica-com/](https://apis.io/providers/superclonica-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SuperClonica text to speech: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/superclonica-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
